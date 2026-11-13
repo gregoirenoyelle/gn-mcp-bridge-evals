@@ -74,7 +74,7 @@ npx --no-install wp-env stop
 
 `.github/workflows/tests.yml` runs on every push to `main`, on pull requests and on demand. Layer 1 runs in one job (about 5 minutes). The agent cases checked with the scripted model (no AI, no API key needed, marked `slow`) run in a second job in parallel, except on pull requests.
 
-Each report states the `gn-mcp-bridge` version tested. Last validated version: 1.8.2.
+Each report states the `gn-mcp-bridge` version tested. Last validated version: 1.8.3 (layer 1 and scripted agent cases in CI; the last layer 2 report covers 1.8.2).
 
 ## Test identities
 
